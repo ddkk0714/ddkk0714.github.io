@@ -31,6 +31,4 @@ exclude:
   - promo/
   - DEVLOG_GUIDE.md
   - README.md
-  - Gemfile
-  - Gemfile.lock
   - vendor/

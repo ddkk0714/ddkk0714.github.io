@@ -12,8 +12,10 @@
 로컬 미리보기:
 
 ```sh
-bundle install
-bundle exec jekyll serve --drafts
+gem install jekyll jekyll-feed jekyll-seo-tag jekyll-sitemap kramdown-parser-gfm
+jekyll serve --drafts
 ```
+
+배포는 GitHub Pages 기본 Jekyll 환경(github-pages)으로 빌드한다.
 
 글꼴: [네오둥근모](https://github.com/neodgm/neodgm) (SIL OFL 1.1, `assets/fonts/OFL-neodgm.txt`)
