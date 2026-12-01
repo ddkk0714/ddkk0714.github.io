@@ -1,0 +1,36 @@
+title: "King_Jo Devlog"
+description: "게임 기획자 지망생 조명희의 게임 개발 일지 — 기획 의도, 구현, 회고"
+author: "조명희 (King_Jo)"
+lang: ko
+url: "https://ddkk0714.github.io"
+baseurl: ""
+timezone: Asia/Seoul
+
+github_username: ddkk0714
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+permalink: /devlog/:year/:month/:day/:title/
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "projects" }
+    values: { layout: project }
+
+# 블로그에 올라가지 않는 폴더 (SNS 초안, 작성 가이드)
+exclude:
+  - promo/
+  - DEVLOG_GUIDE.md
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor/

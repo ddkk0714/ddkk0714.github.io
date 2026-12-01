@@ -1,0 +1,29 @@
+---
+layout: default
+title: King_Jo Devlog
+---
+<section class="hero">
+  <span class="tag">GAME DESIGNER · DEVLOG</span>
+  <h1>즐거움을 전달하는<br>게임을 만들고 기록합니다.</h1>
+  <p>게임 기획자를 목표로 하는 조명희(King_Jo)의 개발 일지입니다. 무엇을 왜 만들었는지(기획 의도), 어떻게 만들었는지(구현), 무엇을 배웠는지(회고)를 남깁니다.</p>
+</section>
+
+<h2 class="section-title">프로젝트</h2>
+<div class="project-grid">
+  {% assign projects = site.pages | where: 'layout', 'project' | sort: 'order' %}
+  {% for p in projects %}
+  <a class="card" href="{{ p.url | relative_url }}">
+    {% if p.cover %}<img src="{{ p.cover | relative_url }}" alt="" loading="lazy">{% endif %}
+    <div class="card-body">
+      <span class="meta">{{ p.status }}</span>
+      <h3>{{ p.title }}</h3>
+      <p>{{ p.tagline }}</p>
+    </div>
+  </a>
+  {% endfor %}
+</div>
+
+<h2 class="section-title">최근 개발 일지</h2>
+{% assign recent = site.posts | slice: 0, 6 %}
+{% include post-list.html posts=recent %}
+<p><a href="{{ '/devlog/' | relative_url }}">전체 개발 일지 보기 →</a></p>

@@ -1,0 +1,18 @@
+{% if include.posts.size > 0 %}
+<ul class="post-list">
+  {% for post in include.posts %}
+  <li>
+    <a href="{{ post.url | relative_url }}">
+      {% if post.cover %}<img src="{{ post.cover | relative_url }}" alt="" loading="lazy">{% endif %}
+      <div>
+        <p class="meta">{{ post.date | date: '%Y.%m.%d' }}{% if post.project_name %} · {{ post.project_name }}{% endif %}</p>
+        <h3>{{ post.title }}</h3>
+        {% if post.summary %}<p>{{ post.summary }}</p>{% endif %}
+      </div>
+    </a>
+  </li>
+  {% endfor %}
+</ul>
+{% else %}
+<p class="empty">아직 올라온 개발 일지가 없습니다.</p>
+{% endif %}

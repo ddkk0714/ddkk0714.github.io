@@ -1,0 +1,20 @@
+---
+layout: default
+---
+<article class="post">
+  <header class="post-head">
+    {% if page.project %}<a class="tag" href="{{ '/projects/' | append: page.project | append: '/' | relative_url }}">{{ page.project_name | default: page.project }}</a>{% endif %}
+    <h1>{{ page.title }}</h1>
+    <p class="meta">{{ page.date | date: '%Y.%m.%d' }}{% if page.devlog_no %} · 개발 일지 #{{ page.devlog_no }}{% endif %}{% if page.role %} · 맡은 일: {{ page.role }}{% endif %}</p>
+    {% if page.summary %}<p class="summary">{{ page.summary }}</p>{% endif %}
+  </header>
+  {% if page.cover %}<img class="cover" src="{{ page.cover | relative_url }}" alt="{{ page.cover_alt | default: page.title }}">{% endif %}
+  <div class="post-body">
+    {{ content }}
+  </div>
+  {% if page.tags %}<p class="post-tags">{% for t in page.tags %}<span>#{{ t }}</span> {% endfor %}</p>{% endif %}
+  <nav class="post-nav">
+    {% if page.previous %}<a href="{{ page.previous.url | relative_url }}">← {{ page.previous.title }}</a>{% else %}<span></span>{% endif %}
+    {% if page.next %}<a href="{{ page.next.url | relative_url }}">{{ page.next.title }} →</a>{% endif %}
+  </nav>
+</article>

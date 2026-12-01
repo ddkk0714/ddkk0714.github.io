@@ -1,0 +1,8 @@
+[Bluesky — 이미지: x-compare.jpg, diff-boxes.jpg / 300자 이내]
+
+Porting my jam game from web to Unity. Both versions load the exact same game state, then I diff frames on a 24px grid.
+
+Found a font baked at the wrong size and transitions skipping steps.
+
+#gamedev #indiedev
+https://ddkk0714.github.io/devlog/2026/12/01/revive-web-to-unity/

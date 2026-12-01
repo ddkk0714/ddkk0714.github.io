@@ -1,0 +1,24 @@
+[X 한국어 — 이미지: x-compare.jpg, diff-boxes.jpg]
+
+해커톤 때 웹으로 만든 도트 게임을 Unity로 옮기는 중.
+"비슷해 보인다"로 넘기지 않고, 같은 시드·같은 상태로 띄워 24px 칸 단위로 원본과 비교했다.
+
+편성실 화면 일치율 96.9% → 99.0%
+
+#인디게임 #게임개발 #Unity
+https://ddkk0714.github.io/devlog/2026/12/01/revive-web-to-unity/
+
+
+[X English — images: x-compare.jpg, diff-boxes.jpg]
+
+Porting my jam game from web (Phaser) to Unity.
+Instead of eyeballing it, I load the exact same game state in both and diff the frames on a 24px grid.
+
+Office screen: 96.9% → 99.0% pixel match.
+
+#gamedev #indiedev #unity3d #pixelart
+https://ddkk0714.github.io/devlog/2026/12/01/revive-web-to-unity/
+
+
+[팁] 토요일에 올린다면 English 글에 #screenshotsaturday 를 추가.
+[팁] 링크가 들어간 글은 노출이 줄 수 있어서, 링크는 첫 답글에 따로 다는 것도 방법.

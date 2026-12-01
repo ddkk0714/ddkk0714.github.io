@@ -1,0 +1,22 @@
+---
+layout: default
+---
+<article class="project">
+  <header class="post-head">
+    <span class="tag">{{ page.status }}</span>
+    <h1>{{ page.title }}</h1>
+    {% if page.tagline %}<p class="summary">{{ page.tagline }}</p>{% endif %}
+    <table class="facts">
+      {% if page.genre %}<tr><th>장르</th><td>{{ page.genre }}</td></tr>{% endif %}
+      {% if page.engine %}<tr><th>엔진</th><td>{{ page.engine }}</td></tr>{% endif %}
+      {% if page.team %}<tr><th>팀</th><td>{{ page.team }}</td></tr>{% endif %}
+      {% if page.role %}<tr><th>내 역할</th><td>{{ page.role }}</td></tr>{% endif %}
+    </table>
+  </header>
+  {% if page.cover %}<img class="cover" src="{{ page.cover | relative_url }}" alt="{{ page.title }}">{% endif %}
+  <div class="post-body">{{ content }}</div>
+  <h2 class="section-title">이 프로젝트의 개발 일지</h2>
+  {% assign key = page.slug | default: page.name | remove: '.md' %}
+  {% assign logs = site.posts | where: 'project', key %}
+  {% include post-list.html posts=logs %}
+</article>
