@@ -1,0 +1,26 @@
+[X 한국어 — 이미지: x-ko.jpg, film-window.jpg]
+
+새 기획에서 플레이어는 싸우지 않고 방송만 찍는다.
+용사가 위기에 빠지면 전투가 멈추고 묻는다. 찍을까, 끌까?
+
+찍으면 조회수, 끄면 용사와의 인연도.
+무엇을 고르든 전투 결과는 같게 만들었다.
+
+#인디게임 #게임개발 #Unity
+https://ddkk0714.github.io/devlog/2026/12/12/revive-filming-dilemma/
+
+
+[X English — images: x-en.jpg, film-window.jpg]
+
+In my game you never fight. You only film your hero's dungeon stream.
+
+When things get rough, combat pauses: shoot, skip, or cut the feed?
+Filming earns views. Cutting earns trust.
+Either way, the fight plays out the same.
+
+#gamedev #indiedev #unity3d
+https://ddkk0714.github.io/devlog/2026/12/12/revive-filming-dilemma/
+
+
+[팁] 토요일에 올린다면 English 글의 #unity3d 를 #screenshotsaturday 로 바꿔 올린다 (그냥 추가하면 280을 넘음).
+[팁] 링크가 들어간 글은 노출이 줄 수 있어서, 링크는 첫 답글에 따로 다는 것도 방법.
