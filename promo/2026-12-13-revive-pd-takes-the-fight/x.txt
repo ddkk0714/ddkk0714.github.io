@@ -1,0 +1,26 @@
+[X 한국어 — 이미지: x-ko.jpg, paper-layers.jpg]
+
+지난주엔 "플레이어는 촬영만 한다"였다.
+이번 주엔 그 촬영 창을 버리고 PD가 직접 싸우게 했다.
+
+자동 PD로 원정 25,000번을 돌려 보니 패배는 2번.
+너무 쉬워서 뒤 의뢰 난이도를 다시 잡았다.
+
+#인디게임 #게임개발 #Unity
+https://ddkk0714.github.io/devlog/2026/12/13/revive-pd-takes-the-fight/
+
+
+[X English — images: x-en.jpg, paper-layers.jpg]
+
+Last week: "you only film the fight."
+This week I scrapped that and let the player fight.
+
+Then I ran 25,000 bot runs of the first quest.
+2 losses. Later quests weren't harder either, so I rebalanced them.
+
+#gamedev #indiedev #pixelart
+https://ddkk0714.github.io/devlog/2026/12/13/revive-pd-takes-the-fight/
+
+
+[팁] 링크가 들어간 글은 노출이 줄 수 있어서, 링크는 첫 답글에 따로 다는 것도 방법.
+[팁] 두 번째 이미지는 paper-layers.jpg(한 칸 = 그림 5장) 대신 scenes.jpg(칸 종류 4장)를 써도 된다.
