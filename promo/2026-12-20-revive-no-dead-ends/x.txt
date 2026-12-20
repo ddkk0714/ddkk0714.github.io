@@ -1,0 +1,24 @@
+[X 한국어 — 이미지: x-ko.jpg, lanes.jpg]
+
+던전에서 막다른 길과 되돌아가기를 없앴다.
+갈림길 양쪽 중 어디가 위험한지는 안 알려 준다. 고르는 건 도박.
+
+길 모양만 바꿨는데 패배율이 7%→11%로 올라서 다시 맞췄다.
+
+#인디게임 #게임개발 #Unity
+https://ddkk0714.github.io/devlog/2026/12/20/revive-no-dead-ends/
+
+
+[X English — images: x-en.jpg, twotone.jpg]
+
+Removed every dead end from my dungeon.
+Each floor is now one road forward. Forks split and rejoin, and you're never told which side is dangerous.
+
+Changing only the layout pushed one quest's loss rate from 7% to 11%.
+
+#gamedev #indiedev #pixelart
+https://ddkk0714.github.io/devlog/2026/12/20/revive-no-dead-ends/
+
+
+[팁] 링크가 들어간 글은 노출이 줄 수 있어서, 링크는 첫 답글에 따로 다는 것도 방법.
+[팁] 영어 글 두 번째 이미지는 twotone.jpg(원본 색 → 디더 → 최종 두 색 비교) 대신 parry.jpg(패링 타이밍)를 써도 된다.
